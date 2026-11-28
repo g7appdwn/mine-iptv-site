@@ -1,11 +1,11 @@
 {
   "name": "MINE Iptv",
   "short_name": "MINE",
-  "description": "Watch 4K and 8K live sports, movies, and series. Try MINE Iptv free for 24 hours and pick your plan when you're ready. Watch on any device.",
-  "start_url": "/",
+  "description": "Stream 4K and 8K sports, TV, and movies on any device. Explore 55,000+ live channels and 200,000+ VOD with a free trial today. Plans for every budget.",
+  "start_url": "/mine-iptv-site/",
   "display": "standalone",
   "background_color": "#08080a",
-  "theme_color": "#1ad1ff",
+  "theme_color": "#3457D5",
   "icons": [
     {
       "src": "assets/favicon-192x192.png",
