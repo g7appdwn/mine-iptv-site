@@ -54,4 +54,4 @@ Disallow: /order/
 Disallow: /go/
 
 # Sitemap location
-Sitemap: https://g7appdwn.github.io/mine-iptv-site/sitemap.xml
+Sitemap: https://mine-iptv.shop/sitemap.xml

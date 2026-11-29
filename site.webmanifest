@@ -1,8 +1,8 @@
 {
   "name": "MINE Iptv",
   "short_name": "MINE",
-  "description": "Over 55,000 live channels and 200,000 movies and series in 4K and 8K. Start your free 24-hour trial with MINE Iptv today. Plans for every budget.",
-  "start_url": "/mine-iptv-site/",
+  "description": "Stream 55,000+ live channels and 200,000+ movies in 4K and 8K. Try MINE Iptv free for 24 hours to explore live sports and entertainment. Plans for every budget.",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#08080a",
   "theme_color": "#3457D5",
