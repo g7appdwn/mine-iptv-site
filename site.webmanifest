@@ -1,11 +1,11 @@
 {
   "name": "MINE Iptv",
   "short_name": "MINE",
-  "description": "Stream 55,000+ live channels and 200,000+ movies in 4K and 8K. Try MINE Iptv free for 24 hours to explore live sports and entertainment. Plans for every budget.",
+  "description": "Watch football, NBA, UFC, boxing, and F1 in 4K or 8K with MINE Iptv. Try the 24-hour free trial today and see matchday your way. Plans for every budget.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#08080a",
-  "theme_color": "#3457D5",
+  "theme_color": "#1a7dff",
   "icons": [
     {
       "src": "assets/favicon-192x192.png",
